@@ -130,11 +130,7 @@ get_header();?>
     <section class="img-separator">
         <div class="container">
             <div class="column-full">
-                <?php 
-                $section03_img = get_field('section_03_banner_image');
-                if( !empty( $section03_img ) ): ?>
-                    <img src="<?php echo esc_url($section03_img['url']); ?>" alt="<?php echo esc_attr($section03_img['alt']); ?>" />
-                <?php endif; ?>
+                <?php echo get_field('section_03_banner_video') ?>
             </div>
         </div>
     </section>
