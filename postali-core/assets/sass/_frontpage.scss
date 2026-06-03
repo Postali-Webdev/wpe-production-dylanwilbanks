@@ -334,6 +334,11 @@
         
         .container {
             @include img-border;
+
+            .column-full {
+                max-width: 1030px;
+                margin: 0 auto 1px;
+            }
         }
     }
 
